@@ -2,5 +2,5 @@
 
 ***
 
-..My place to learn more about Git/GitHub in an organized place 0<br>
-..A place that I might showcase my knowledge publicly<br>
+..My place to learn more about Git/GitHub in an organized place <br>
+..A place that I might showcase my knowledge publicly <br>
